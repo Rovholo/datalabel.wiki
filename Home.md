@@ -10,4 +10,6 @@ This project has been developed by the group: No _STRINGS_ Attached
 ### Lenny Bokgoshi 1385651
 ### Brendon Rovholo 1432447
 
-The following is a preview of what the project does or check out this link on YouTube [Video Annotation](https://www.youtube.com/watch?v=ljI5pAowACc)
+The following is a preview of what the project will do. Check out this link on YouTube [Video Annotation](https://www.youtube.com/watch?v=ljI5pAowACc)
+
+More about the product is on the next page.
