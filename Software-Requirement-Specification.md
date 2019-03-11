@@ -25,6 +25,18 @@ The main function of our system is to label objects found in images and videos. 
 
 ## 3.2. Performance Requirements
 
+Req-1: The system should allows users to register.
+
+Req-2: The system should allow users to log in.
+
+Req-3: The system should allow the product owner to log in.
+
+Req-4: The system should give the product owner an option to upload images with a list of labels.
+
+Req-5: The system should be able to load random images for users to label.
+
+Req-6: 
+
 ## 3.3. Design Constraints
 
 ## 3.4. Key Features
