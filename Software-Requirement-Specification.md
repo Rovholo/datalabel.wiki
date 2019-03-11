@@ -13,10 +13,17 @@ Please refer to this video  [Vatic](http://www.cs.columbia.edu/~vondrick/vatic/)
 ## 2.1. Product Perspective
 
 ## 2.2. Product Functions
+The main function of our system is to label objects found in images and videos. Other functions include: uploading images and videos, rating a label, viewing the ratings of labels for an image or video and viewing an average of the ratings.
 
 ## 2.3. User Characteristics
+A researcher may upload images and videos.
+A user may apply labels to objects in the images and videos.
 
 ## 2.4. Constraints, Assumptions and Dependencies
+Our assumptions:
+* The researcher is the only user able to upload images and videos.
+* Only images will be uploaded for the first sprint.
+
 
 # 3. SPECIFIC REQUIREMENTS
 
@@ -35,12 +42,17 @@ Req-4: The system should give the product owner an option to upload images with 
 
 Req-5: The system should be able to load random images for users to label.
 
-Req-6: 
-
 ## 3.3. Design Constraints
+* Time
+* Only the researcher may upload images and videos.
+* The user interface will be designed for ease-of-use.
 
-## 3.4. Key Features
-
-# 4. VALIDATION CHECKS
+# 4. QUALITY
 
 ## 4.1. Validity Checks
+* Consistency check
+* Realism check
+* Verifiability check
+* Completeness check
+## 4.2. Quality Requirements
+* The user interface of the data labeling will be designed  for ease-of-use and will be appropriate for a computer-literate user community with no additional training required.
