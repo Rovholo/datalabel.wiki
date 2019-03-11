@@ -10,16 +10,15 @@ Our system is a data labeling system. It allows for objects in images and videos
 Please refer to this video  [Vatic](http://www.cs.columbia.edu/~vondrick/vatic/)  
 
 # 2. OVERALL DESCRIPTION
-## 2.1. Product Perspective
 
-## 2.2. Product Functions
+## 2.1. Product Functions
 The main function of our system is to label objects found in images and videos. Other functions include: uploading images and videos, rating a label, viewing the ratings of labels for an image or video and viewing an average of the ratings.
 
-## 2.3. User Characteristics
+## 2.2. User Characteristics
 A researcher may upload images and videos.
 A user may apply labels to objects in the images and videos.
 
-## 2.4. Constraints, Assumptions and Dependencies
+## 2.3. Constraints, Assumptions and Dependencies
 Our assumptions:
 * The researcher is the only user able to upload images and videos.
 * Only images will be uploaded for the first sprint.
