@@ -9,7 +9,26 @@ Our system is a data labeling system. It allows for objects in images and videos
 ## 1.3. References
 Please refer to this video  [Vatic](http://www.cs.columbia.edu/~vondrick/vatic/)  
 
-# 2. SPECIFIC REQUIREMENTS
+# 2. OVERALL DESCRIPTION
+## 2.1. Product Perspective
 
-## 2.1. Functions
+## 2.2. Product Functions
+
+## 2.3. User Characteristics
+
+## 2.4. Constraints, Assumptions and Dependencies
+
+# 3. SPECIFIC REQUIREMENTS
+
+## 3.1. Functions
 The main function of our system is to label objects found in images and videos. Other functions include: uploading images and videos, rating a label, viewing the ratings of labels for an image or video and viewing an average of the ratings.
+
+## 3.2. Performance Requirements
+
+## 3.3. Design Constraints
+
+## 3.4. Key Features
+
+# 4. VALIDATION CHECKS
+
+## 4.1. Validity Checks
