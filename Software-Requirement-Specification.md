@@ -1,7 +1,7 @@
 # 1. INTRODUCTION
 
 ## 1.1. Purpose
-The purpose of this project is to deliver a system that will allow a researcher to upload images and videos and will allow users to apply labels to these images and videos.
+The purpose of this project is to deliver a system that will allow a researcher to upload images and videos, and allow users to apply labels to these images and videos.
 
 ## 1.2. Scope
 Our system is a data labeling system. It allows for objects in images and videos to be labelled. The images and videos are uploaded by a researcher and are labelled by users. These labels will be stored in a database and will be rated according to their percentage accuracy.
