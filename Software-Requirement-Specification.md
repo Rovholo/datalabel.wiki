@@ -61,3 +61,8 @@ Req-8: The researcher should be able to view the ratings and the average of the 
 * Completeness check
 ## 4.2. Quality Requirements
 * The user interface of the data labeling will be designed  for ease-of-use and will be appropriate for a computer-literate user community with no additional training required.
+
+# 5. DIAGRAMS
+
+## 5.1. Deployment Diagram
+
