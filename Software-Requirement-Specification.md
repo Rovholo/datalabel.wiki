@@ -67,3 +67,7 @@ Req-8: The researcher should be able to view the ratings and the average of the 
 ## 5.1. Deployment Diagram
 
 ![Deployment Diagram](https://github.com/Rovholo/datalabel/blob/master/Deployment%20Diagram.png)
+
+## 5.2. Component Diagram
+
+![Component Diagram]()
