@@ -75,7 +75,7 @@ Req-8: The researcher should be able to view the ratings and the average of the 
 ## 5.3. Use Case Diagram
 
 The use case diagram provides an overview of the set of use cases and the actors that interact with them. Our system has two actors: the administrator (Richard) and the user. The administrator is responsible for uploading images and managing labels. The user labels images uploaded by the administrator.
-![Use Case Diagram](https://github.com/Rovholo/datalabel/blob/master/usecasediagram.png)
+![Use Case Diagram](https://github.com/Rovholo/datalabel/blob/master/usecasediagram(1).png)
 
 ## 5.4. ERD
 
