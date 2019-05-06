@@ -75,3 +75,7 @@ Req-8: The researcher should be able to view the ratings and the average of the 
 ## 5.3. Use Case Diagram
 
 ![Use Case Diagram](https://github.com/Rovholo/datalabel/blob/master/usecasediagram.png)
+
+## 5.4. ERD
+
+![Entity Relationship Diagram](https://github.com/Rovholo/datalabel/blob/master/SDProjectERD.png)
