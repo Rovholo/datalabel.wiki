@@ -71,3 +71,7 @@ Req-8: The researcher should be able to view the ratings and the average of the 
 ## 5.2. Component Diagram
 
 ![Component Diagram](https://github.com/Rovholo/datalabel/blob/master/componentdiagram(1).png)
+
+## 5.3. Use Case Diagram
+
+![Use Case Diagram](https://github.com/Rovholo/datalabel/blob/master/usecasediagram.png)
