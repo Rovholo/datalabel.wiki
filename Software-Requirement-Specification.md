@@ -15,7 +15,7 @@ Please refer to this video  [Vatic](http://www.cs.columbia.edu/~vondrick/vatic/)
 The main function of our system is to label objects found in images and videos. Other functions include: uploading images and videos, rating a label, viewing the ratings of labels for an image or video and viewing an average of the ratings.
 
 ## 2.2. User Characteristics
-A researcher may upload images and videos.
+An administrator may upload images and videos.
 A user may apply labels to objects in the images and videos.
 
 ## 2.3. Constraints, Assumptions and Dependencies
@@ -74,6 +74,7 @@ Req-8: The researcher should be able to view the ratings and the average of the 
 
 ## 5.3. Use Case Diagram
 
+The use case diagram provides an overview of the set of use cases and the actors that interact with them. Our system has two actors: the administrator (Richard) and the user. The administrator is responsible for uploading images and managing labels. The user labels images uploaded by the administrator.
 ![Use Case Diagram](https://github.com/Rovholo/datalabel/blob/master/usecasediagram.png)
 
 ## 5.4. ERD
