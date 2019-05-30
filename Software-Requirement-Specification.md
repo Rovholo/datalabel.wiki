@@ -61,22 +61,3 @@ Req-8: The researcher should be able to view the ratings and the average of the 
 * Completeness check
 ## 4.2. Quality Requirements
 * The user interface of the data labeling will be designed  for ease-of-use and will be appropriate for a computer-literate user community with no additional training required.
-
-# 5. DIAGRAMS
-
-## 5.1. Deployment Diagram
-
-![Deployment Diagram](https://github.com/Rovholo/datalabel/blob/master/Deployment%20Diagram.png)
-
-## 5.2. Component Diagram
-
-![Component Diagram](https://github.com/Rovholo/datalabel/blob/master/componentdiagram(1).png)
-
-## 5.3. Use Case Diagram
-
-The use case diagram provides an overview of the set of use cases and the actors that interact with them. Our system has two actors: the administrator (Richard) and the user. The administrator is responsible for uploading images and managing labels. The user labels images uploaded by the administrator.
-![Use Case Diagram](https://github.com/Rovholo/datalabel/blob/master/usecasediagram(1).png)
-
-## 5.4. ERD
-
-![Entity Relationship Diagram](https://github.com/Rovholo/datalabel/blob/master/SDProjectERD.png)
