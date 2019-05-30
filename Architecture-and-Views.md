@@ -57,6 +57,7 @@ The project incorporates many development tools :
 ## 3.3. Use Case Diagram
 
 The use case diagram provides an overview of the set of use cases and the actors that interact with them. Our system has two actors: the administrator (Richard) and the user. The administrator is responsible for uploading images and managing labels. The user labels images uploaded by the administrator.
+
 ![Use Case Diagram](https://github.com/Rovholo/datalabel/blob/master/UCD.png)
 
 ## 3.4. ERD
