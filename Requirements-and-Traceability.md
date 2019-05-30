@@ -56,3 +56,4 @@ UC-16: Delete Label
 
 # 3. Traceability Matrix 
 
+![Traceability Matrix](https://github.com/Rovholo/datalabel/blob/master/TraceabilityMatrix.jpeg)
