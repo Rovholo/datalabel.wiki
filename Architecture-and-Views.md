@@ -43,3 +43,7 @@ The project incorporates many development tools :
  * Schedule : taiga.io
  * Diagrams : draw.io
  * Coverage and CI : travis-ci.org
+
+# 3. Size and Performance
+
+The selected architecture supports the sizing and timing requirements through the implementation of a client-server architecture. The client portion is implemented on local campus PCs or remote dial up PCs. The size of the software is still not calculated but will be known by the end of the project. The client computers need to have a web browser to access the system. All the functionalities will be processed at the backend. The components have been designed to ensure that minimal disk and memory requirements are needed on the PC client portion.
