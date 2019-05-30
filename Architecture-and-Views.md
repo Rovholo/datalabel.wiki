@@ -39,3 +39,7 @@ The system responds to any request under standard database and web server timeou
 
 ## 2.6 Development Tools
 The project incorporates many development tools :
+ * Database : MySQL (phpmyadmin lamp server)
+ * Schedule : taiga.io
+ * Diagrams : draw.io
+ * Coverage and CI : travis-ci.org
