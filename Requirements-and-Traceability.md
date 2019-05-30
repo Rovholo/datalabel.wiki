@@ -54,6 +54,9 @@ UC-15: Update Label
 
 UC-16: Delete Label
 
-# 3. Traceability Matrix 
+# 3. Traceability Matrix
+
+This matrix shows the relationship between the system's requirements and what use cases they are implemented according to.
+ 
 
 ![Traceability Matrix](https://github.com/Rovholo/datalabel/blob/master/TraceabilityMatrix.jpeg)
